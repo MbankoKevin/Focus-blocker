@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 260px; font-family: system-ui, sans-serif; padding: 12px; margin: 0; }
+    h3 { margin: 0 0 10px; font-size: 16px; }
+    input, textarea, button { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 8px; }
+    textarea { resize: vertical; height: 60px; }
+    button { background: #1a73e8; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    button:hover { background: #1558b0; }
+    ul { list-style: none; padding: 0; margin: 10px 0 0; max-height: 150px; overflow-y: auto; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; border-bottom: 1px solid #eee; font-size: 13px; }
+    .del { width: auto; background: #e53935; padding: 2px 6px; margin: 0; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <h3>Focus Blocker</h3>
+  <input type="text" id="itemInput" placeholder="URL or keyword (e.g., reddit.com)">
+  <textarea id="noteInput" placeholder="Pop-up note (e.g., Finish your work first!)"></textarea>
+  <button id="addBtn">Add Block</button>
+  <ul id="blockList"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
